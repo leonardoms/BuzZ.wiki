@@ -1,1 +1,1 @@
-BuzZ - watch the wor_l_d
+BuzZ - watch the world in words
