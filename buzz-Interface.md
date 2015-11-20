@@ -6,7 +6,7 @@
 
 **Definitions**
 
-`BUZZ(obj)` - converts (by type casting) the object into `buzz` interface object.
+* `BUZZ(obj)` - converts (by type casting) the object into `buzz` interface object.
 
 **Objects**
 
