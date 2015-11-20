@@ -1,4 +1,4 @@
-### The Interface
+## The Buzz Interface
 
 **Include**
 
@@ -27,3 +27,7 @@ just creates a valid but dummy `buzz` interface implementation. `bzdata` must be
 * `const char* buzz_name(buzz *bz)` - Returns the name of `buzz` implementation.
 
 * `const char* buzz_data_name(buzz *bz)` - Returns the name of `buzzData` implementation for the `bz` object.
+
+## Implementations
+
+### Twitter
