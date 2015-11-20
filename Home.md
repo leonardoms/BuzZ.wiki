@@ -2,7 +2,7 @@ BuzZ is a extensible and configurable library for network data collect from soci
 
 ### buzz Interface
 
-Implements the connection with the network and how the library will communicate with social medias (eg.: twitter, facebook, instagram, etc.)
+Implements the connection with the network and how the library will communicate with social medias (eg.: twitter, facebook, instagram, etc.) ([read more](https://github.com/leonardoms/BuzZ/wiki/buzz-Interface))
 
 ### buzzData Interface
 
