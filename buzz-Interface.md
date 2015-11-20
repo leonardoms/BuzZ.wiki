@@ -1,0 +1,29 @@
+### The Interface
+
+**Include**
+
+* `#include <buzz.h>`
+
+**Definitions**
+
+`BUZZ(obj)` - converts (by type casting) the object into `buzz` interface object.
+
+**Objects**
+
+* `buzz`
+is the main object that defines the interface implementations.
+
+**Functions:**
+
+* `buzz* buzz_create_default(buzzData *bzdata)` - 
+just creates a valid but dummy `buzz` interface implementation. `bzdata` must be a pointer to a `buzzData` object. The function returns a pointer to a `buzz` object.
+
+* `void buzz_collect(buzz *bz);` - after configured the `buzzData` and `buzz` it self, this function starts the real search or streaming from valid data on web. 
+
+* `void buzz_write_config(buzz *bz, buzzValue_t* bzvalue)` - write a configuration value.
+
+* `buzzValue_t* buzz_read_config(buzz *bz, const char* key)` - read the value of `key` configuration. Returns a pointer for a buzzValue.
+
+* `const char* buzz_name(buzz *bz)` - Returns the name of `buzz` implementation.
+
+* `const char* buzz_data_name(buzz *bz)` - Returns the name of `buzzData` implementation for the `bz` object.
