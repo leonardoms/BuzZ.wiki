@@ -18,7 +18,7 @@ is the main object that defines the interface implementations.
 * `buzz* buzz_create_default(buzzData *bzdata)` - 
 just creates a valid, but dummy, `buzz` interface implementation. `bzdata` must be a pointer to a `buzzData` object. The function returns a pointer to a `buzz` object.
 
-* `void buzz_collect(buzz *bz);` - after configured the `buzzData` and `buzz` it self, this function starts the real search or streaming from valid data on web. 
+* `void buzz_collect(buzz *bz);` - after configured the `buzzData` and `buzz` it self, this function starts the real search or streaming from web. 
 
 * `void buzz_write_config(buzz *bz, buzzValue_t* bzvalue)` - write a configuration value.
 
