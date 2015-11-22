@@ -47,7 +47,7 @@ just creates a valid, but dummy, `buzz` interface implementation. `bzdata` must 
 
 **Configuration**
 
-| Key                  | Type   | Required | description                                                                 |
+| Key                  | Type   | Required | Description                                                                 |
 |----------------------|--------|----------|-----------------------------------------------------------------------------|
 | twitter_consumer_key | String | yes      | The consumer key from dev.twitter.com                                       |
 | twitter_consumer_key | String | yes      | The consumer secret from dev.twitter.com                                    |
