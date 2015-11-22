@@ -47,7 +47,13 @@ just creates a valid, but dummy, `buzz` interface implementation. `bzdata` must 
 
 **Configuration**
 
-| Key                  | Type   | description                           |
-|----------------------|--------|---------------------------------------|
-| twitter_consumer_key | String | The consumer key from dev.twitter.com |
-| twitter_consumer_key | String |                                       |
+| Key                  | Type   | description                                                                 |
+|----------------------|--------|-----------------------------------------------------------------------------|
+| twitter_consumer_key | String | The consumer key from dev.twitter.com                                       |
+| twitter_consumer_key | String | The consumer secret from dev.twitter.com                                    |
+| twitter_token        | String | The application token from dev.twitter.com                                  |
+| twitter_token_secret | String | The application secret from dev.twitter.com                                 |
+| twitter_keywords     | String | A comma separated list of words used in twitter API search                  |
+| twitter_filter       | String | A custom regex filter applied after twitter_keywords                        |
+| twitter_language     | String | A comma separated list of languages used in search                          |
+| twitter_collect      | String | A comma/semicolon separated list of data field and your related json field. |
