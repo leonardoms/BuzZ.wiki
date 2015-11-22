@@ -10,8 +10,7 @@
 
 **Objects**
 
-* `buzz`
-is the main object that defines the interface implementations.
+* `buzz` - is the main object that defines the interface implementations.
 
 **Functions:**
 
@@ -31,3 +30,14 @@ just creates a valid, but dummy, `buzz` interface implementation. `bzdata` must 
 ## Implementations
 
 ### Twitter
+
+**Definitions**
+
+* `BUZZ_TWITTER(obj)` - converts (by type casting) the object into `buzzTwitter` object.
+
+**Objects**
+
+* `buzzTwitter` - is the main object that defines the twitter interface implementations.
+
+**Functions:**
+`buzzTwitter* buzz_create_twitter(buzzData  *bzdata)` - creates a `buzzTwitter` interface implementation. `bzdata` must be a pointer to a `buzzData` object. The function returns a pointer to a `buzzTwitter` object.
