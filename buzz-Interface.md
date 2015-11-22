@@ -29,6 +29,8 @@ just creates a valid, but dummy, `buzz` interface implementation. `bzdata` must 
 
 ## Implementations
 
+***
+
 ### Twitter
 
 **Definitions**
@@ -40,4 +42,12 @@ just creates a valid, but dummy, `buzz` interface implementation. `bzdata` must 
 * `buzzTwitter` - is the main object that defines the twitter interface implementations.
 
 **Functions:**
+
 `buzzTwitter* buzz_create_twitter(buzzData  *bzdata)` - creates a `buzzTwitter` interface implementation. `bzdata` must be a pointer to a `buzzData` object. The function returns a pointer to a `buzzTwitter` object.
+
+**Configuration**
+
+| Key                  | Type   | description                           |
+|----------------------|--------|---------------------------------------|
+| twitter_consumer_key | String | The consumer key from dev.twitter.com |
+| twitter_consumer_key | String |                                       |
