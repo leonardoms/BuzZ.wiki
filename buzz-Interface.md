@@ -57,3 +57,7 @@ just creates a valid, but dummy, `buzz` interface implementation. `bzdata` must 
 | twitter_filter       | String | no       | A custom regex filter applied after twitter_keywords                        |
 | twitter_language     | String | no       | A comma separated list of languages used in search                          |
 | twitter_collect      | String | no       | A comma/semicolon separated list of data field and your related json field. |
+
+***
+
+### Facebook
