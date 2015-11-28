@@ -50,7 +50,7 @@ just creates a valid, but dummy, `buzz` interface implementation. `bzdata` must 
 | Key                  | Type   | Required | Description                                                                 |
 |----------------------|--------|----------|-----------------------------------------------------------------------------|
 | twitter_consumer_key | String | yes      | The consumer key from dev.twitter.com                                       |
-| twitter_consumer_key | String | yes      | The consumer secret from dev.twitter.com                                    |
+| twitter_consumer_secret | String | yes      | The consumer secret from dev.twitter.com                                    |
 | twitter_token        | String | yes      | The application token from dev.twitter.com                                  |
 | twitter_token_secret | String | yes      | The application secret from dev.twitter.com                                 |
 | twitter_keywords     | String | no       | A comma separated list of words used in twitter API search                  |
